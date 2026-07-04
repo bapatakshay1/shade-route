@@ -1,0 +1,20 @@
+# secrets — never commit API keys
+.env
+.env.local
+
+# python
+server/venv/
+**/__pycache__/
+*.pyc
+
+# generated datasets (rebuild with server/build_data.py — ~900MB total)
+server/data/
+
+# frontend
+web/node_modules/
+web/dist/
+
+.DS_Store
+
+# osmnx HTTP response cache
+server/cache/
